@@ -15,7 +15,7 @@ MEOOWOWOWOW
 
 - `nap / shrug` -> break / continue
 
-- `trick / knock` -> function / return
+- `trick / knock` -> function / return (does implicit return by default)
 
 - `leap / land / paws` -> `try / catch / finally`
 

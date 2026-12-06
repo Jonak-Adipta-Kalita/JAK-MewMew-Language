@@ -1,0 +1,41 @@
+~ lexer_test.mew
+~ comments are skipped: kit cat sniff "string" 123
+
+kit five = 5;
+kit ten = 10;
+
+trick add(x, y) {
+	x + y;
+};
+
+kit result = add(five, ten);
+
+cat PI = 3.14;
+kit name = "hello meow";
+kit kitten = 1; ~ keyword inside a longer name is an identifier
+
+sniff five < ten {
+	knock treat;
+} sniffmore five >= ten {
+	knock nope;
+} hiss {
+	knock zzz;
+}
+
+zoomies five != 10 {
+	five += 1;
+	sniff five == 8 { nap }
+	shrug;
+}
+
+chase i in 1..10 {
+	i % 2;
+}
+
+leap {
+	10 / 2 * 3 - 1;
+} land e {
+	e;
+} paws {
+	not treat and nope or treat;
+}
