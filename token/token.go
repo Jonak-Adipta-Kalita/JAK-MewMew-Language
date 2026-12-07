@@ -100,8 +100,8 @@ var keywords = map[string]TokenType{
 	"not":       NOT,
 }
 
-func LookupIdent(ident string) TokenType {
-	if tok, ok := keywords[ident]; ok {
+func LookupIdent(identifier string) TokenType {
+	if tok, ok := keywords[identifier]; ok {
 		return tok
 	}
 	return IDENTIFIER

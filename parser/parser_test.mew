@@ -1,0 +1,4 @@
+kit x = 5;
+kit y = 10;
+cat foobar = 838383;
+cat PI = 3.14;
