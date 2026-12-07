@@ -53,27 +53,36 @@ const (
 	RBRACKET = "]"
 
 	// KEYWORDS
-	CAT       = "CAT"
-	KIT       = "KIT"
-	TRICK     = "TRICK"
-	KNOCK     = "KNOCK"
+	CAT = "CAT"
+	KIT = "KIT"
+
+	TRICK = "TRICK"
+	KNOCK = "KNOCK"
+
 	SNIFF     = "SNIFF"
 	SNIFFMORE = "SNIFFMORE"
 	HISS      = "HISS"
-	ZOOMIES   = "ZOOMIES"
-	CHASE     = "CHASE"
-	IN        = "IN"
-	NAP       = "NAP"
-	SHRUG     = "SHRUG"
-	LEAP      = "LEAP"
-	LAND      = "LAND"
-	PAWS      = "PAWS"
-	TREAT     = "TREAT"
-	NOPE      = "NOPE"
-	ZZZ       = "ZZZ"
-	AND       = "AND"
-	OR        = "OR"
-	NOT       = "NOT"
+
+	ZOOMIES = "ZOOMIES"
+	CHASE   = "CHASE"
+
+	IN = "IN"
+
+	NAP   = "NAP"
+	SHRUG = "SHRUG"
+
+	LEAP = "LEAP"
+	LAND = "LAND"
+	PAWS = "PAWS"
+
+	TREAT = "TREAT"
+	NOPE  = "NOPE"
+
+	ZZZ = "ZZZ"
+
+	AND = "AND"
+	OR  = "OR"
+	NOT = "NOT"
 )
 
 var keywords = map[string]TokenType{

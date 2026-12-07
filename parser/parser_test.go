@@ -24,9 +24,9 @@ func checkParserErrors(t *testing.T, p *Parser) {
 }
 
 func TestDeclarationStatement(t *testing.T) {
-	data, err := os.ReadFile("parser_test.mew")
+	data, err := os.ReadFile("parser_test/declaration.mew")
 	if err != nil {
-		t.Fatalf("could not read parser_test.mew: %v", err)
+		t.Fatalf("could not read parser_test/declaration.mew: %v", err)
 	}
 
 	input := string(data)
@@ -93,4 +93,36 @@ func testDeclarationStatment(t *testing.T, s ast.Statement, name, keyword string
 	}
 
 	return true
+}
+
+func TestKnockStatements(t *testing.T) {
+	data, err := os.ReadFile("parser_test/knock.mew")
+	if err != nil {
+		t.Fatalf("could not read parser_test/knock.mew: %v", err)
+	}
+
+	input := string(data)
+
+	l := lexer.New(input)
+	p := New(l)
+
+	program := p.ParseProgram()
+	checkParserErrors(t, p)
+
+	if len(program.Statements) != 3 {
+		t.Fatalf("program.Statements does not contain 3 statements. got=%d",
+			len(program.Statements))
+	}
+
+	for _, stmt := range program.Statements {
+		knockStmt, ok := stmt.(*ast.KnockStatement)
+		if !ok {
+			t.Errorf("stmt not *ast.KnockStatement. got=%T", stmt)
+			continue
+		}
+		if knockStmt.TokenLiteral() != "knock" {
+			t.Errorf("knockStmt.TokenLiteral not 'knock', got %q",
+				knockStmt.TokenLiteral())
+		}
+	}
 }
